@@ -1,5 +1,5 @@
 ---
-title: 'Introducing Cubean – A Speedcubing Timer Built with Passion'
+title: 'Introducing Cubean'
 description: "Meet Cubean – an online speedcubing timer and solve tracker built to help cubers track their progress, explore statistics, and share their achievements. Here's a look at the project, the technology behind it, and what's coming next."
 pubDate: 2026-11-07
 draft: false
