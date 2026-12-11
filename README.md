@@ -7,11 +7,11 @@ My personal website and blog, built with Astro.
 1. Install dependencies:
 
    ```bash
-   bun install
+   npm install
    ```
 
 2. Start development server:
 
    ```bash
-   bun run dev
+   npm run dev
    ```

@@ -1,18 +1,5 @@
 // @ts-check
-import { defineConfig, fontProviders } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
-import partytown from '@astrojs/partytown';
+import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
-export default defineConfig({
-  site: 'https://zorreth.com',
-  fonts: [
-    {
-      provider: fontProviders.google(),
-      name: 'Roboto Mono',
-      cssVariable: '--font-mono',
-      weights: ['400', '600'],
-    },
-  ],
-  integrations: [sitemap(), partytown()],
-});
+export default defineConfig({});
