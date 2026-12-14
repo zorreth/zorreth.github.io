@@ -1,13 +1,59 @@
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
-    <title>Astro</title>
-  </head>
-  <body>
-    <h1>Astro</h1>
-  </body>
-</html>
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import meImage from '../assets/me.jpg';
+---
+
+<Layout
+  title="zorreth"
+  description="Hi! My name is Kirill, and I am a full-stack developer, focused on building a high quality web applications of any size and purpose."
+>
+  <main>
+    <Image src={meImage} alt="Me." width={320} height={320} class="avatar" loading="eager" />
+
+    <h1>Kirill Siukhin</h1>
+
+    <div class="buttons">
+      <a href="https://t.me/zorreth" class="button telegram">
+        Telegram
+      </a>
+      <a href="https://discord.com/users/1006899291824078858" class="button discord">
+        Discord
+      </a>
+      <a href="https://github.com/zorreth" class="button github">
+        GitHub
+      </a>
+
+      <hr />
+
+      <a href="mailto:kirillsiukhin@proton.me" class="button email">
+        Email
+      </a>
+      <a href="/zorreth.asc" class="button gpg" download>
+        GPG Key
+      </a>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .avatar {
+    border-radius: 512px;
+    max-width: 360px;
+    max-height: 360px;
+  }
+
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+</style>
