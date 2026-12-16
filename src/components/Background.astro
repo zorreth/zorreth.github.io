@@ -1,0 +1,47 @@
+<div id="background">
+  <slot />
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.clouds.min.js"></script>
+
+<script>
+  /*
+  VANTA.CLOUDS({
+    el: '#background',
+    mouseControls: false,
+    touchControls: false,
+    gyroControls: false,
+    minHeight: 200.0,
+    minWidth: 200.0,
+    speed: 0.8,
+  });
+  */
+
+  VANTA.CLOUDS({
+    el: '#background',
+    mouseControls: false,
+    touchControls: false,
+    gyroControls: false,
+    minHeight: 200,
+    minWidth: 200,
+    speed: 0.8,
+
+    skyColor: 0x080d1c,
+    cloudColor: 0x242b50,
+    cloudShadowColor: 0x090b18,
+    sunColor: 0x7773c8,
+    sunGlareColor: 0x393b75,
+    sunlightColor: 0x7773c8,
+  });
+</script>
+
+<style>
+  #background {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+  }
+</style>

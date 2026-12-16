@@ -24,9 +24,17 @@ const { title, description } = Astro.props;
 </html>
 
 <style>
+  :root {
+    --color-text: #100b00;
+    --color-bg: #f4f4f8;
+    --color-divider: #cfcbc9;
+  }
+
   body {
     font-family: var(--font-jetbrains-mono);
     margin: 0;
     padding: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
   }
 </style>
