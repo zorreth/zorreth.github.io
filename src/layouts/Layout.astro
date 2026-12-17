@@ -25,9 +25,21 @@ const { title, description } = Astro.props;
 
 <style>
   :root {
+    color-scheme: light;
+
     --color-text: #100b00;
     --color-bg: #f4f4f8;
     --color-divider: #cfcbc9;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+
+      --color-text: #e8e8f0;
+      --color-bg: #080d1c;
+      --color-divider: #30344a;
+    }
   }
 
   body {

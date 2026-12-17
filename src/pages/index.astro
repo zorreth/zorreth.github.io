@@ -19,8 +19,8 @@ import meImage from '../assets/me.jpg';
         <div class="grid">
           <span>programmer</span>
           <span>photographer</span>
-          <span>speedcuber</span>
           <span>musician</span>
+          <span>speedcuber</span>
         </div>
       </div>
 
@@ -161,7 +161,7 @@ import meImage from '../assets/me.jpg';
     padding: 8px;
     width: 100%;
     text-align: center;
-    color: var(--color-bg);
+    color: #e8e8f0;
     box-shadow: var(--shadow-offset) var(--shadow-offset) 0 0 var(--color-shadow);
     text-decoration: none;
 
@@ -208,8 +208,8 @@ import meImage from '../assets/me.jpg';
   }
 
   .gpg {
-    --color-shadow: #36353780;
-    background-color: #363537;
+    --color-shadow: #18171780;
+    background-color: #181717;
   }
 
   .avatar {
@@ -218,12 +218,12 @@ import meImage from '../assets/me.jpg';
     max-height: 360px;
   }
 
-  .about {
-  }
-
   .about .grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    text-align: center;
+  }
+
+  .about .grid span:nth-child(even) {
+    text-align: right;
   }
 </style>
