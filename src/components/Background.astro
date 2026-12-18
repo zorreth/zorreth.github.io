@@ -1,11 +1,20 @@
-<div id="background">
+---
+import 'pure-snow.js/style.css';
+---
+
+<div>
   <slot />
+
+  <div id="background" />
+  <div id="snow" data-count="50" />
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.clouds.min.js"></script>
 
 <script>
+  import { createSnow, showSnow } from 'pure-snow.js';
+
   const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
   const themeQuery = window.matchMedia('(prefers-color-scheme: dark)');
 
@@ -41,11 +50,20 @@
 
   let vanta: VantaEffect | null = null;
 
+  const updateTheme = () => {
+    if (!vanta) return;
+
+    vanta.setOptions(themeQuery.matches ? darkTheme : lightTheme);
+  };
+
   const updateBackground = () => {
     if (motionQuery.matches || document.hidden) {
       vanta?.destroy();
       vanta = null;
+      showSnow(false);
       return;
+    } else {
+      showSnow(true);
     }
 
     if (!vanta) {
@@ -55,19 +73,26 @@
     }
   };
 
-  themeQuery.addEventListener('change', updateBackground);
+  themeQuery.addEventListener('change', updateTheme);
   motionQuery.addEventListener('change', updateBackground);
   document.addEventListener('visibilitychange', updateBackground);
 
+  createSnow();
   updateBackground();
 </script>
 
 <style>
-  #background {
+  #background,
+  #snow {
     position: fixed;
     inset: 0;
-    width: 100vw;
-    height: 100vh;
+  }
+
+  #background {
+    z-index: -2;
+  }
+
+  #snow {
     z-index: -1;
   }
 </style>

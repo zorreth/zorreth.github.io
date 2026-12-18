@@ -35,5 +35,4 @@ declare const VANTA: Vanta;
 
 interface Window {
   VANTA: Vanta;
-  THREE: typeof import('three');
 }

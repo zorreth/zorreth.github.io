@@ -14,6 +14,7 @@
   },
   "dependencies": {
     "astro": "^7.5.2",
+    "pure-snow.js": "^2.1.0",
     "three": "^0.187.0",
     "vanta": "^0.5.24"
   },

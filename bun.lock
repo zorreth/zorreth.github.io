@@ -6,6 +6,7 @@
       "name": "zorreth.github.io",
       "dependencies": {
         "astro": "^7.5.2",
+        "pure-snow.js": "^2.1.0",
         "three": "^0.187.0",
         "vanta": "^0.5.24",
       },
@@ -454,6 +455,8 @@
     "process-ancestry": ["process-ancestry@0.1.0", "", {}, "sha512-tGqJW/UnclpYASFcM6Xh8D8l/BMtaQ9+CSG0vlJSJTcdMM4lDRv4c6H0Pdcsfted+bVczdYSfk2fdukg2gQkZg=="],
 
     "property-information": ["property-information@7.2.0", "", {}, "sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg=="],
+
+    "pure-snow.js": ["pure-snow.js@2.1.0", "", {}, "sha512-+nucAfvxnOp+p2VdQRYJkATcz/d/f7txgxzU0ybb1po5XzLzQpwxOiz6PfdzwQCPLOMBOQ8Lx1OZVon8xB8vaQ=="],
 
     "radix3": ["radix3@1.1.2", "", {}, "sha512-b484I/7b8rDEdSDKckSSBA8knMpcdsXudlE/LNL639wFoHKwLbEkQFZHWEYwDC0wa0FKUcCY+GAF73Z7wxNVFA=="],
 
