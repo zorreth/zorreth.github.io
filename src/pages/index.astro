@@ -15,13 +15,7 @@ import meImage from '../assets/me.jpg';
 
       <div class="about">
         <h1>Kirill Siukhin</h1>
-
-        <div class="grid">
-          <span>programmer</span>
-          <span>photographer</span>
-          <span>musician</span>
-          <span>speedcuber</span>
-        </div>
+        <span>programmer ~ photographer ~ musician ~ speedcuber</span>
       </div>
 
       <div class="buttons">
@@ -158,12 +152,14 @@ import meImage from '../assets/me.jpg';
     --shadow-offset: 4px;
 
     position: relative;
-    padding: 8px;
     width: 100%;
-    text-align: center;
+    padding: 8px;
     color: #e8e8f0;
-    box-shadow: var(--shadow-offset) var(--shadow-offset) 0 0 var(--color-shadow);
+    text-align: center;
     text-decoration: none;
+
+    box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--color-shadow);
+    background-color: var(--color-background);
 
     transition:
       transform 0.3s,
@@ -172,7 +168,12 @@ import meImage from '../assets/me.jpg';
 
   .button:hover {
     transform: translate(var(--shadow-offset), var(--shadow-offset));
-    box-shadow: 0 0 0 0 var(--color-shadow);
+    box-shadow: 0 0 0 var(--color-shadow);
+  }
+
+  .button:focus-visible {
+    outline: none;
+    transform: scale(1.05);
   }
 
   .button > svg {
@@ -184,32 +185,32 @@ import meImage from '../assets/me.jpg';
 
   .telegram {
     --color-shadow: #26a5e480;
-    background-color: #26a5e4;
+    --color-background: #26a5e4;
   }
 
   .discord {
     --color-shadow: #5865f280;
-    background-color: #5865f2;
+    --color-background: #5865f2;
   }
 
   .github {
     --color-shadow: #18171780;
-    background-color: #181717;
+    --color-background: #181717;
   }
 
   .email {
     --color-shadow: #ff747780;
-    background-color: #ff7477;
+    --color-background: #ff7477;
   }
 
   .gallery {
     --color-shadow: #de6b4880;
-    background-color: #de6b48;
+    --color-background: #de6b48;
   }
 
   .gpg {
     --color-shadow: #18171780;
-    background-color: #181717;
+    --color-background: #181717;
   }
 
   .avatar {
@@ -218,12 +219,7 @@ import meImage from '../assets/me.jpg';
     max-height: 360px;
   }
 
-  .about .grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .about .grid span:nth-child(even) {
-    text-align: right;
+  .about {
+    text-align: center;
   }
 </style>
