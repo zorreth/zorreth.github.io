@@ -1,7 +1,7 @@
 interface VantaEffect {
   destroy: () => void;
   resize: () => void;
-  setOptions: (options: Record<string, unknown>) => void;
+  setOptions: (options: VantaOptions) => void;
 }
 
 interface VantaOptions {
