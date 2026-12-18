@@ -162,12 +162,17 @@ import meImage from '../assets/me.jpg';
     background-color: var(--color-background);
 
     transition:
-      transform 0.3s,
-      box-shadow 0.3s;
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
   }
 
   .button:hover {
-    transform: translate(var(--shadow-offset), var(--shadow-offset));
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--color-shadow);
+  }
+
+  .button:active {
+    transform: translate(4px, 4px);
     box-shadow: 0 0 0 var(--color-shadow);
   }
 
@@ -221,5 +226,11 @@ import meImage from '../assets/me.jpg';
 
   .about {
     text-align: center;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .button {
+      transition: none;
+    }
   }
 </style>
