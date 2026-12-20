@@ -1,0 +1,80 @@
+---
+interface Props {
+  href: string;
+  bgColor: string;
+  shadowColor: string;
+  download?: boolean;
+}
+
+const { href, bgColor, shadowColor, download } = Astro.props;
+---
+
+<div class="wrapper" style={`--shadow-color: ${shadowColor}; --background-color: ${bgColor}`}>
+  <a href={href} class="button" download={download}>
+    <slot />
+  </a>
+
+  <div class="shadow" />
+</div>
+
+<style>
+  .wrapper {
+    --shadow-offset: 6px;
+
+    position: relative;
+    width: 100%;
+  }
+
+  .button {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 8px;
+
+    color: #e8e8f0;
+    text-align: center;
+    text-decoration: none;
+    background-color: var(--background-color);
+
+    transition: transform 0.2s ease;
+  }
+
+  .shadow {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+
+    transform: translate(var(--shadow-offset), var(--shadow-offset));
+    background-color: var(--shadow-color);
+  }
+
+  .button:hover {
+    transform: translate(-2px, -2px);
+  }
+
+  .button:active {
+    transform: translate(var(--shadow-offset), var(--shadow-offset));
+  }
+
+  .button:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 4px;
+  }
+
+  .button > svg {
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .button {
+      transition: none;
+    }
+  }
+</style>
