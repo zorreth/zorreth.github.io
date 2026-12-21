@@ -1,17 +1,28 @@
 # zorreth.github.io
 
-My personal website and blog, built with Astro.
+My personal website, built with Astro.
+
+## Prerequisites
+
+- [Bun](https://bun.com)
 
 ## How to run
 
-1. Install dependencies:
+1. Clone and enter the repository:
 
    ```bash
-   npm install
+   git clone https://github.com/zorreth/zorreth.github.io
+   cd zorreth.github.io
    ```
 
-2. Start development server:
+2. Install dependencies:
 
    ```bash
-   npm run dev
+   bun install
+   ```
+
+3. Start development server:
+
+   ```bash
+   bun run dev
    ```
