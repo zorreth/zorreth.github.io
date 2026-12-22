@@ -15,9 +15,7 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.2",
-    "pure-snow.js": "^2.1.0",
-    "three": "^0.188.0",
-    "vanta": "^0.5.24"
+    "pure-snow.js": "^2.1.0"
   },
   "devDependencies": {
     "@types/three": "^0.187.0",
